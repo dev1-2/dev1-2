@@ -18,6 +18,11 @@ I'm a self-taught engineer from **Bremen, Germany**, working where software meet
 
 ## Featured projects
 
+### 🚀 [sb3-to-mcu](https://github.com/dev1-2/sb3-to-mcu) · *new*
+Run Stable-Baselines3 policies (PPO, SAC, TD3, A2C, DDPG) on microcontrollers. One command turns a trained model into a **single dependency-free C header** with normalization, action scaling and optional int8 weights built in, and `--verify` proves the C output matches SB3.
+
+`Python` `C99` `Reinforcement Learning` `TinyML` `ESP32` `Claude Skill`
+
 <table>
 <tr>
 <td width="50%" valign="top">
