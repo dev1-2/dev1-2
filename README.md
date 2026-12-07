@@ -82,12 +82,7 @@ Interactive cellular-automaton simulation of how wildfires spread, right in the 
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MuJoCo-0d1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Reinforcement_Learning-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/KiCad-0d1117?style=for-the-badge&logo=kicad&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=white" />
+  <b>Also:</b> MuJoCo · Reinforcement Learning (PPO) · KiCad · ESP32 · Ollama · OpenCV · MediaPipe
 </p>
 
 ## Let's build something
