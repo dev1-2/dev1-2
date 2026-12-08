@@ -1,62 +1,104 @@
 <div align="center">
 
-# dev1-2
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f6feb,100:7b2ff7&height=230&section=header&text=dev1-2&fontColor=ffffff&fontSize=72&fontAlignY=34&desc=Robots%20%E2%80%A2%20Reinforcement%20Learning%20%E2%80%A2%20Custom%20Silicon&descSize=20&descAlignY=56" width="100%" />
 
-**Self-taught engineer building robots, the circuit boards inside them, and the AI that makes them move.**
+<a href="https://pypi.org/project/sb3-to-mcu/"><img src="https://img.shields.io/badge/shipping-real_software-1f6feb?style=for-the-badge" /></a>
+<img src="https://img.shields.io/badge/age-17-7b2ff7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/based_in-Bremen,_DE-0d1117?style=for-the-badge" />
 
-Bremen, Germany · reinforcement learning · embedded systems · web
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=I+teach+robots+to+walk+with+reinforcement+learning.;I+design+the+PCBs+they+run+on.;I+run+neural+nets+on+%244+microcontrollers.;I+ship+open+source+the+world+can+pip+install." alt="Typing SVG" />
 
 </div>
 
 ---
 
-I work across the whole stack of a physical robot: the reinforcement-learning policy in
-simulation, the multi-layer PCB it runs on, and the firmware that ties them together. I like
-problems that only count as solved when real hardware moves. Everything below is my own work.
+<div align="center">
+<b>Self-taught engineer working across the entire stack of a physical robot</b> — the RL policy in simulation, the multi-layer board it runs on, and the firmware that ties them together. I only count a problem as solved when real hardware moves. Everything here is my own work.
+</div>
 
-## Selected work
+<br/>
 
-### [sb3-to-mcu](https://github.com/dev1-2/sb3-to-mcu) &nbsp;[![PyPI](https://img.shields.io/pypi/v/sb3-to-mcu?label=pypi&color=1f6feb)](https://pypi.org/project/sb3-to-mcu/)
+## ⚡ Flagship projects
 
-A tool to run Stable-Baselines3 reinforcement-learning policies on microcontrollers. One command
-turns a trained model into a **single dependency-free C header** — observation normalization, action
-scaling and optional int8 quantization included — and verifies the generated C against
-`model.predict()` to the 7th decimal. Published on PyPI, with a full test suite, CI and an agent skill.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<sub>`Python` · `C99` · `Reinforcement Learning` · `TinyML` · `ESP32`</sub>
+### 🚀 [sb3-to-mcu](https://github.com/dev1-2/sb3-to-mcu)
+[![PyPI](https://img.shields.io/pypi/v/sb3-to-mcu?label=pip%20install&color=1f6feb)](https://pypi.org/project/sb3-to-mcu/)
 
-### [Hexapod](https://github.com/dev1-2/Hexapod)
+Run **Stable-Baselines3 policies on a $4 microcontroller**. One command turns a trained model into a single dependency-free C header — normalization, action scaling and int8 quantization built in — and **verifies the C against PyTorch to the 7th decimal**.
 
-A six-legged robot I'm building end to end. A ~7k-parameter policy trained with **PPO in MuJoCo**
-(~141M steps) learns to walk using only what the real robot can measure, so the same network fits on
-an **ESP32-S3**. The custom hexagonal mainboard — 18 servos across three isolated power domains, with
-current sensing — is designed in KiCad and passes DRC.
+Published on PyPI · full test suite · CI · agent skill.
 
-<sub>`MuJoCo` · `PPO` · `KiCad` · `ESP32-S3` · `Embedded C`</sub>
+`Python` `C99` `RL` `TinyML` `ESP32`
 
-### Modular Dynamic Transformer &nbsp;<sub>research, private</sub>
+</td>
+<td width="50%" valign="top">
 
-A continual-learning prototype that fights **catastrophic forgetting** by allocating task-specific
-transformer adapters on the fly and routing inputs with a learned softmax router. Validated on a
-synthetic task suite; paper draft in progress.
+### 🦿 [Hexapod](https://github.com/dev1-2/Hexapod)
 
-<sub>`Python` · `Transformers` · `Continual Learning`</sub>
+A six-legged robot built **end to end**. A ~7k-parameter policy trained with **PPO in MuJoCo** (~141M steps) learns to walk from only what the real robot can sense — small enough to run on the **ESP32-S3** itself.
 
-### [Hand-Gesture Fluid Simulation](https://github.com/dev1-2/hand-gesture-fluid-simulation)
+Custom hexagonal mainboard: 18 servos, three isolated power domains, current sensing. KiCad, DRC-clean.
 
-A real-time **Navier-Stokes** fluid solver you stir and color with your bare hands over a webcam,
-using MediaPipe hand tracking. Pure Python.
+`MuJoCo` `PPO` `KiCad` `ESP32-S3`
 
-<sub>`Python` · `NumPy` · `OpenCV` · `MediaPipe`</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Toolbox
+### 🧠 Modular Dynamic Transformer <sub>research</sub>
 
-**Languages** Python · C / C++ · JavaScript · Java
-**ML / RL** PyTorch · Stable-Baselines3 · MuJoCo · reinforcement learning · continual learning
-**Hardware** KiCad · ESP32 / ESP32-S3 · Raspberry Pi · multi-layer PCB design · local LLMs (Ollama)
-**Web** HTML / CSS · modern JS · static hosting
+Fighting **catastrophic forgetting** by spawning task-specific transformer adapters on the fly and routing inputs through a learned softmax router. Validated on a synthetic task suite — paper draft in progress.
 
-## Now
+`Transformers` `Continual Learning`
 
-Building the Hexapod toward its first physical run, and open to **AI / robotics internships** and
-research collaborations. Reach me by opening an issue on any repository.
+</td>
+<td width="50%" valign="top">
+
+### 🌊 [Hand-Gesture Fluid](https://github.com/dev1-2/hand-gesture-fluid-simulation)
+
+A real-time **Navier-Stokes** fluid you stir and color with your bare hands over a webcam, tracked with MediaPipe. Pure Python, runs live.
+
+`NumPy` `OpenCV` `MediaPipe`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,pytorch,arduino,raspberrypi,linux,git,github,vscode,html,css&perline=13" />
+</p>
+
+<p align="center">
+  <b>RL / ML</b> &nbsp;Stable-Baselines3 · MuJoCo · PPO · continual learning &nbsp;&nbsp;|&nbsp;&nbsp; <b>Hardware</b> &nbsp;KiCad · ESP32-S3 · multi-layer PCB · local LLMs (Ollama)
+</p>
+
+## 📊 By the numbers
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dev1-2&show_icons=true&hide_title=true&hide_rank=false&theme=tokyonight&bg_color=0d1117&border_color=1f6feb&icon_color=7b2ff7&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev1-2&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=1f6feb&langs_count=8" />
+
+<img src="https://github-readme-streak-stats.demolab.com/?user=dev1-2&theme=tokyonight&background=0d1117&border=1f6feb&ring=7b2ff7&fire=7b2ff7&currStreakLabel=58a6ff" width="470" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🎯 Building the Hexapod toward its first physical run — open to AI / robotics internships.
+
+<i>Open an issue on any repo to reach me.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,60:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
+
+</div>
