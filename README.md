@@ -80,17 +80,6 @@ A real-time **Navier-Stokes** fluid you stir and color with your bare hands over
   <b>RL / ML</b> &nbsp;Stable-Baselines3 · MuJoCo · PPO · continual learning &nbsp;&nbsp;|&nbsp;&nbsp; <b>Hardware</b> &nbsp;KiCad · ESP32-S3 · multi-layer PCB · local LLMs (Ollama)
 </p>
 
-## 📊 By the numbers
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dev1-2&show_icons=true&hide_title=true&hide_rank=false&theme=tokyonight&bg_color=0d1117&border_color=1f6feb&icon_color=7b2ff7&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev1-2&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=1f6feb&langs_count=8" />
-
-<img src="https://github-readme-streak-stats.demolab.com/?user=dev1-2&theme=tokyonight&background=0d1117&border=1f6feb&ring=7b2ff7&fire=7b2ff7&currStreakLabel=58a6ff" width="470" />
-
-</div>
-
 ---
 
 <div align="center">
